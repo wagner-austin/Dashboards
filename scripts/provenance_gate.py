@@ -18,12 +18,14 @@ WHERE THE VALIDATOR AND THE WIKIS ARE. Both live outside this repository,
 and the gate finds them in exactly one place: beside it. The directory that
 holds this repository is the projects root, the validator is
 ``<projects root>/deliverable-write/scripts/validate-deliverable.sh``, and the
-wikis it reads are the projects root's ``wiki``, ``me-wiki``, ``MCPs`` and
-``API`` checkouts. A workstation has that layout as ``~/PROJECTS``, where
+wikis it reads are the projects root's ``wiki`` (the research wiki
+repository, whose ``personal``, ``tech`` and ``me`` folders are three of the
+wikis since MCPs board task 2736973e), ``MCPs`` and ``API`` checkouts. A
+workstation has that layout as ``~/PROJECTS``, where
 ``deliverable-write`` is a directory junction to the skill at
 ``~/.claude/skills/deliverable-write``. A fleet node has it as the stage
 root, because API ``tools/fleet/fleet.json`` declares the validator and the
-four wikis as companions of the Dashboards project, and a companion lands
+three wiki repositories as companions of the Dashboards project, and a companion lands
 beside the export it serves (board task ddd25310).
 
 GITHUB ACTIONS CANNOT RUN THIS, and the omission is deliberate rather than an
